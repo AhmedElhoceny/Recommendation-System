@@ -1,0 +1,6 @@
+user,Alice Johnson,Bob Smith,Carol Williams,David Brown,Eva Martinez
+Alice Johnson,1.0000,0.1091,0.0000,0.0000,0.0000
+Bob Smith,0.1091,1.0000,0.0816,0.0000,0.0000
+Carol Williams,0.0000,0.0816,1.0000,0.0000,0.2118
+David Brown,0.0000,0.0000,0.0000,1.0000,0.0000
+Eva Martinez,0.0000,0.0000,0.2118,0.0000,1.0000

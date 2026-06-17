@@ -1,0 +1,20 @@
+user_id,user_name,product_id,product_name,score
+16,Alice Johnson,77,Wireless Noise-Cancelling Headphones,6
+16,Alice Johnson,79,Mechanical Keyboard,13
+16,Alice Johnson,80,USB-C Hub 7-in-1,13
+16,Alice Johnson,81,Portable SSD 1 TB,6
+17,Bob Smith,78,"4K Smart TV – 55""",11
+17,Bob Smith,79,Mechanical Keyboard,1
+17,Bob Smith,86,Clean Code,5
+17,Bob Smith,94,Adjustable Dumbbells Set (5–52 lb),5
+18,Carol Williams,86,Clean Code,1
+18,Carol Williams,88,Atomic Habits,21
+18,Carol Williams,89,The Pragmatic Programmer,10
+18,Carol Williams,93,Yoga Mat Premium,3
+19,David Brown,90,Stainless Steel Coffee Maker,10
+19,David Brown,91,Non-Stick Cookware Set (10 pc),10
+19,David Brown,92,Robot Vacuum Cleaner,6
+20,Eva Martinez,84,Waterproof Hiking Jacket,5
+20,Eva Martinez,85,Running Shoes,6
+20,Eva Martinez,93,Yoga Mat Premium,23
+20,Eva Martinez,95,Mountain Bike Helmet,14

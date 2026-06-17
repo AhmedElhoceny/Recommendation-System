@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pyodbc
+python-dotenv
+passlib[bcrypt]
+bcrypt==4.2.1
+email-validator
+# data science
+pandas
+numpy
+scipy
+scikit-learn
+# hybrid recommendation model (LightFM-equivalent, pre-built wheels)
+implicit
+joblib
+cython

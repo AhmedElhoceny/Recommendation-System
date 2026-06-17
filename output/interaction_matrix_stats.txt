@@ -1,0 +1,23 @@
+INTERACTION MATRIX STATISTICS
+========================================
+Users           : 5
+Items           : 16
+Matrix shape    : 5 × 16  (80 cells)
+Observed pairs  : 19  (23.8%)
+Sparsity        : 76.2%
+
+Raw score stats (non-zero only):
+  Min   : 1.0
+  Max   : 23.0
+  Mean  : 8.89
+  Std   : 5.86
+
+Normalized score stats (non-zero only):
+  Min   : 0.2242
+  Max   : 1.0000
+  Mean  : 0.7623
+
+Sparse matrix (CSR):
+  nnz   : 19
+  dtype : float64
+  shape : (5, 16)
